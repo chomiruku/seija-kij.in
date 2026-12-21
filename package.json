@@ -23,24 +23,24 @@
   "dependencies": {
     "@nuxt/icon": "^2.6.5",
     "@nuxt/image": "^2.2.1",
-    "@nuxt/ui": "^4.13.2",
+    "@nuxt/ui": "^4.13.3",
     "chalk": "^6.0.1",
     "nuxt": "^4.7.1",
     "sharp": "^0.35.6",
     "tailwind-scrollbar": "^4.0.2",
     "vue": "^3.5.47",
-    "vue-router": "^5.7.0"
+    "vue-router": "^5.7.5"
   },
   "devDependencies": {
-    "@iconify-json/lucide": "^1.2.165",
+    "@iconify-json/lucide": "^1.2.167",
     "@nuxt/eslint": "^1.17.0",
-    "@playwright/test": "^1.66.0",
+    "@playwright/test": "^1.66.1",
     "@vitest/coverage-v8": "^5.1.2",
     "@vitest/ui": "^5.0.5",
     "@vue/test-utils": "^2.6.0",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "happy-dom": "^21.0.4",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.5",
     "vitest": "^5.0.0"
   }
 }
